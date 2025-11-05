@@ -1,3 +1,5 @@
+
+
 # 📚 genre-based-book-recommender
 
 A production-ready genre-based book recommendation system with instant enrichment, favorites, and a modern web UI. Built using Python, Flask, pandas, and SQLite.
@@ -6,7 +8,7 @@ A production-ready genre-based book recommendation system with instant enrichmen
 
 ## 🚀 Interactive Demo!
 
-![Uploading simplescreenrecorder-2025-11-05_22.58.59-ezgif.com-video-to-gif-converter.gif…]()
+<img width="1578" height="1080" alt="image" src="https://github.com/user-attachments/assets/ddbfb38d-6b37-49d2-89b5-8c8a03e46283" />
 
 > ![Demo GIF]
 
