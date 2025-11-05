@@ -1,0 +1,8 @@
+
+# Core dependencies for genre-based-book-recommender
+Flask
+requests
+pandas
+numpy
+# sqlite3 is built-in with Python
+# Add any other dependencies below
