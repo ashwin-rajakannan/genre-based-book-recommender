@@ -1,13 +1,15 @@
-
+![simplescreenrecorder-2025-11-05_22 58 59-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/6ed7b1fc-3315-402e-9792-18169e56c5dd)
 # 📚 genre-based-book-recommender
 
 A production-ready genre-based book recommendation system with instant enrichment, favorites, and a modern web UI. Built using Python, Flask, pandas, and SQLite.
 
 ---
 
-## 🚀 Interactive Demo
+## 🚀 Interactive Demo!
 
-> ![Screenshot](demo/screenshot.png)
+[Uploading simplescreenrecorder-2025-11-05_22.58.59-ezgif.com-video-to-gif-converter.gif…]()
+
+> ![Demo GIF]
 
 Try the live demo interface to explore book recommendations by genre, author, and search. Add favorites and view enrichment details instantly.
 
